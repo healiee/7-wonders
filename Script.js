@@ -79,7 +79,7 @@ Perhaps heaven just likes saying hello.`,
   about: `**About This Project**
 ────────────────────────────
 Welcome to *Terminal of Wonders v1.0*, a command-line journey through humanity’s greatest creations.  
-Concept, writing, and code by **Ranit Saha**.  
+Concept, writing, and code by **Raj Samanta**.  
 A heritage meets code experiment — where curiosity compiles history.  
 ────────────────────────────
 Type 'analytics' to view system status.`,
@@ -92,7 +92,7 @@ Type 'analytics' to view system status.`,
 • CPU: Human curiosity @ 100% utilization  
 • Network: Connected to the past  
 ────────────────────────────
-Created & maintained by Ranit Saha © 2025  
+Created & maintained by Raj Samanta © 2025  
 All rights reserved. Wonder responsibly.`
 };
 
